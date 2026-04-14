@@ -1,0 +1,406 @@
+<mxfile host="Electron" modified="2023-12-07T07:26:01.567Z" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/22.0.2 Chrome/114.0.5735.289 Electron/25.8.4 Safari/537.36" etag="eWM1N7QfxJtgSnTXKeyu" version="22.0.2" type="device">
+  <diagram name="第 1 页" id="fRnsUWwp8WXwFIstvWZy">
+    <mxGraphModel dx="1809" dy="986" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-1" value="生产产量" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="249" y="40" width="550" height="740" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-5" value="校核前" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-1">
+          <mxGeometry y="23" width="270" height="717" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-5" source="EFdcVy0Pm-yImV611Lgw-7" target="EFdcVy0Pm-yImV611Lgw-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-7" value="开始" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-5">
+          <mxGeometry x="91" y="67" width="85" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-5" source="EFdcVy0Pm-yImV611Lgw-9" target="EFdcVy0Pm-yImV611Lgw-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-9" value="平板产生趟数信息(ods)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-5">
+          <mxGeometry x="73.5" y="157" width="120" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-5" source="EFdcVy0Pm-yImV611Lgw-11" target="EFdcVy0Pm-yImV611Lgw-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-11" value="对矿卡/挖机工作量单机单人工作量进行计算(dwb)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-5">
+          <mxGeometry x="73.5" y="257" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-5" source="EFdcVy0Pm-yImV611Lgw-13" target="EFdcVy0Pm-yImV611Lgw-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-13" value="对项目矿卡/挖机工作量进行核算(dws)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-5">
+          <mxGeometry x="73.5" y="377" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-5" source="EFdcVy0Pm-yImV611Lgw-15" target="EFdcVy0Pm-yImV611Lgw-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-15" value="更新ADS层数据(cow 日写入)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-5">
+          <mxGeometry x="73.5" y="497" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-17" value="结束" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-5">
+          <mxGeometry x="91" y="617" width="85" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-6" value="校核后" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-1">
+          <mxGeometry x="270" y="23" width="280" height="717" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-23" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-6" source="EFdcVy0Pm-yImV611Lgw-19" target="EFdcVy0Pm-yImV611Lgw-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-6" source="EFdcVy0Pm-yImV611Lgw-19" target="EFdcVy0Pm-yImV611Lgw-29">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="241" y="154" />
+              <mxPoint x="241" y="629" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-33" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="EFdcVy0Pm-yImV611Lgw-31">
+          <mxGeometry x="-0.6428" y="2" relative="1" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-19" value="是否产生校核数据" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-6">
+          <mxGeometry x="85" y="127" width="110" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-6" source="EFdcVy0Pm-yImV611Lgw-20" target="EFdcVy0Pm-yImV611Lgw-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-20" value="开始" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-6">
+          <mxGeometry x="97.5" y="47" width="85" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-6" source="EFdcVy0Pm-yImV611Lgw-22" target="EFdcVy0Pm-yImV611Lgw-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-22" value="计算单人/单车工作量" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-6">
+          <mxGeometry x="80" y="227" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-28" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-6" source="EFdcVy0Pm-yImV611Lgw-25" target="EFdcVy0Pm-yImV611Lgw-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-6" source="EFdcVy0Pm-yImV611Lgw-25" target="EFdcVy0Pm-yImV611Lgw-29">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="231" y="677" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="241" y="364" />
+              <mxPoint x="241" y="629" />
+              <mxPoint x="221" y="629" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-34" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="EFdcVy0Pm-yImV611Lgw-32">
+          <mxGeometry x="-0.3822" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-25" value="判断当前排班车辆是否完成工作量校核" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-6">
+          <mxGeometry x="70" y="337" width="140" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-6" source="EFdcVy0Pm-yImV611Lgw-27" target="EFdcVy0Pm-yImV611Lgw-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-27" value="更新ADS层数据(mor 触发式更新插入)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-6">
+          <mxGeometry x="80" y="462" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-29" value="结束" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-6">
+          <mxGeometry x="97.5" y="607" width="85" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-35" value="成本分析" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="240" y="1100" width="550" height="930" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-36" value="校核前" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-35">
+          <mxGeometry y="23" width="270" height="907" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-37" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-36" source="EFdcVy0Pm-yImV611Lgw-38" target="EFdcVy0Pm-yImV611Lgw-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-38" value="开始" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-36">
+          <mxGeometry x="91" y="67" width="85" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-39" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-36" source="EFdcVy0Pm-yImV611Lgw-40" target="EFdcVy0Pm-yImV611Lgw-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-40" value="平板产生趟数信息(ods)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-36">
+          <mxGeometry x="73.5" y="157" width="120" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-41" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-36" source="EFdcVy0Pm-yImV611Lgw-42" target="EFdcVy0Pm-yImV611Lgw-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-42" value="对矿卡/挖机工作量单机单人工作量进行计算(dwb)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-36">
+          <mxGeometry x="73.5" y="257" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-43" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-36" source="EFdcVy0Pm-yImV611Lgw-44" target="EFdcVy0Pm-yImV611Lgw-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-44" value="计算油耗单价(DIM)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-36">
+          <mxGeometry x="73.5" y="347" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-36" source="EFdcVy0Pm-yImV611Lgw-46" target="EFdcVy0Pm-yImV611Lgw-64">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-46" value="计算单车/人油耗成本" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-36">
+          <mxGeometry x="73.5" y="447" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-47" value="结束" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-36">
+          <mxGeometry x="92.5" y="857" width="85" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-67" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-36" source="EFdcVy0Pm-yImV611Lgw-64" target="EFdcVy0Pm-yImV611Lgw-66">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-64" value="计算维保其他费用" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-36">
+          <mxGeometry x="73.5" y="547" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-69" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-36" source="EFdcVy0Pm-yImV611Lgw-66" target="EFdcVy0Pm-yImV611Lgw-68">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-70" value="是" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="EFdcVy0Pm-yImV611Lgw-69">
+          <mxGeometry x="0.1578" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-36" source="EFdcVy0Pm-yImV611Lgw-66" target="EFdcVy0Pm-yImV611Lgw-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-78" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="EFdcVy0Pm-yImV611Lgw-77">
+          <mxGeometry x="-0.7864" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-66" value="加油费用是否更新" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-36">
+          <mxGeometry x="55.25" y="631" width="156.5" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-75" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-36" source="EFdcVy0Pm-yImV611Lgw-68" target="EFdcVy0Pm-yImV611Lgw-74">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-79" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-36" source="EFdcVy0Pm-yImV611Lgw-68" target="EFdcVy0Pm-yImV611Lgw-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-80" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="EFdcVy0Pm-yImV611Lgw-79">
+          <mxGeometry x="-0.5996" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-68" value="其他费用是否更新" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-36">
+          <mxGeometry x="55.25" y="707" width="156.5" height="49.5" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-36" source="EFdcVy0Pm-yImV611Lgw-74" target="EFdcVy0Pm-yImV611Lgw-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-74" value="ads层数据更新" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-36">
+          <mxGeometry x="75" y="787" width="120" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-48" value="校核后" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-35">
+          <mxGeometry x="270" y="23" width="280" height="907" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-49" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-48" source="EFdcVy0Pm-yImV611Lgw-52" target="EFdcVy0Pm-yImV611Lgw-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-92" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-48" source="EFdcVy0Pm-yImV611Lgw-52" target="EFdcVy0Pm-yImV611Lgw-63">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="154" />
+              <mxPoint x="260" y="869" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-97" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="EFdcVy0Pm-yImV611Lgw-92">
+          <mxGeometry x="-0.7983" relative="1" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-52" value="是否产生校核数据" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-48">
+          <mxGeometry x="85" y="127" width="110" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-48" source="EFdcVy0Pm-yImV611Lgw-54" target="EFdcVy0Pm-yImV611Lgw-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-54" value="开始" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-48">
+          <mxGeometry x="97.5" y="47" width="85" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-82" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-48" source="EFdcVy0Pm-yImV611Lgw-56" target="EFdcVy0Pm-yImV611Lgw-81">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-56" value="计算单人/单车工作量" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-48">
+          <mxGeometry x="80" y="227" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-57" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-48" source="EFdcVy0Pm-yImV611Lgw-60" target="EFdcVy0Pm-yImV611Lgw-62">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-48" source="EFdcVy0Pm-yImV611Lgw-60" target="EFdcVy0Pm-yImV611Lgw-63">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="694" />
+              <mxPoint x="260" y="869" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-60" value="判断当前排班车辆是否完成工作量校核" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-48">
+          <mxGeometry x="70" y="667" width="140" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-48" source="EFdcVy0Pm-yImV611Lgw-62" target="EFdcVy0Pm-yImV611Lgw-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-62" value="更新ADS层数据(mor 触发式更新插入)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-48">
+          <mxGeometry x="80" y="757" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-63" value="结束" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-48">
+          <mxGeometry x="97.5" y="847" width="85" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-85" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-48" source="EFdcVy0Pm-yImV611Lgw-81" target="EFdcVy0Pm-yImV611Lgw-86">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="417" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-93" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-48" source="EFdcVy0Pm-yImV611Lgw-81" target="EFdcVy0Pm-yImV611Lgw-63">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="339" />
+              <mxPoint x="260" y="869" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-95" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="EFdcVy0Pm-yImV611Lgw-93">
+          <mxGeometry x="0.2809" y="2" relative="1" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-96" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="EFdcVy0Pm-yImV611Lgw-93">
+          <mxGeometry x="-0.7961" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-81" value="油耗是否发生校核" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-48">
+          <mxGeometry x="55" y="317" width="170" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-48" source="EFdcVy0Pm-yImV611Lgw-86" target="EFdcVy0Pm-yImV611Lgw-87">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-86" value="计算油耗单价(DIM)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-48">
+          <mxGeometry x="80" y="397" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-90" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-48" source="EFdcVy0Pm-yImV611Lgw-87" target="EFdcVy0Pm-yImV611Lgw-89">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-87" value="计算单车/人油耗成本" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-48">
+          <mxGeometry x="80" y="487" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-91" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-48" source="EFdcVy0Pm-yImV611Lgw-89" target="EFdcVy0Pm-yImV611Lgw-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-89" value="计算维保其他费用" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-48">
+          <mxGeometry x="80" y="571" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-151" value="工作效率" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="240" y="2180" width="550" height="740" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-152" value="校核前" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-151">
+          <mxGeometry y="23" width="270" height="717" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-153" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-152" source="EFdcVy0Pm-yImV611Lgw-154" target="EFdcVy0Pm-yImV611Lgw-156">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-154" value="开始" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-152">
+          <mxGeometry x="91" y="67" width="85" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-155" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-152" source="EFdcVy0Pm-yImV611Lgw-156" target="EFdcVy0Pm-yImV611Lgw-158">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-156" value="平板产生趟数信息(ods)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-152">
+          <mxGeometry x="73.5" y="157" width="120" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-157" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-152" source="EFdcVy0Pm-yImV611Lgw-158" target="EFdcVy0Pm-yImV611Lgw-160">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-158" value="对矿卡/挖机工作量单机单人工作量进行计算(dwb)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-152">
+          <mxGeometry x="73.5" y="257" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-182" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-152" source="EFdcVy0Pm-yImV611Lgw-160" target="EFdcVy0Pm-yImV611Lgw-180">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-160" value="对项目矿卡/挖机工作量进行核算(dws)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-152">
+          <mxGeometry x="73.5" y="347" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-161" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-152" source="EFdcVy0Pm-yImV611Lgw-162" target="EFdcVy0Pm-yImV611Lgw-163">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-162" value="更新ADS层数据(cow 日写入)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-152">
+          <mxGeometry x="73.5" y="557" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-163" value="结束" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-152">
+          <mxGeometry x="91" y="657" width="85" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-183" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-152" source="EFdcVy0Pm-yImV611Lgw-180" target="EFdcVy0Pm-yImV611Lgw-162">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-180" value="计算单车/人工作效率" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-152">
+          <mxGeometry x="73.5" y="457" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-164" value="校核后" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-151">
+          <mxGeometry x="270" y="23" width="280" height="717" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-165" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-164" source="EFdcVy0Pm-yImV611Lgw-168" target="EFdcVy0Pm-yImV611Lgw-172">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-187" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-164" source="EFdcVy0Pm-yImV611Lgw-168" target="EFdcVy0Pm-yImV611Lgw-179">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="154" />
+              <mxPoint x="250" y="689" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-189" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="EFdcVy0Pm-yImV611Lgw-187">
+          <mxGeometry x="-0.4692" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-168" value="是否产生校核数据" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-164">
+          <mxGeometry x="85" y="127" width="110" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-169" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-164" source="EFdcVy0Pm-yImV611Lgw-170" target="EFdcVy0Pm-yImV611Lgw-168">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-170" value="开始" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-164">
+          <mxGeometry x="97.5" y="47" width="85" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-185" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-164" source="EFdcVy0Pm-yImV611Lgw-172" target="EFdcVy0Pm-yImV611Lgw-184">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-172" value="计算单人/单车工作量" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-164">
+          <mxGeometry x="80" y="227" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-173" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-164" source="EFdcVy0Pm-yImV611Lgw-176" target="EFdcVy0Pm-yImV611Lgw-178">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-188" value="否" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-164" source="EFdcVy0Pm-yImV611Lgw-176" target="EFdcVy0Pm-yImV611Lgw-179">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="514" />
+              <mxPoint x="250" y="689" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-176" value="判断当前排班车辆是否完成工作量校核" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-164">
+          <mxGeometry x="70" y="487" width="140" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-177" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-164" source="EFdcVy0Pm-yImV611Lgw-178" target="EFdcVy0Pm-yImV611Lgw-179">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-178" value="更新ADS层数据(mor 触发式更新插入)" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-164">
+          <mxGeometry x="80" y="587" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-179" value="结束" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-164">
+          <mxGeometry x="97.5" y="667" width="85" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-186" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="EFdcVy0Pm-yImV611Lgw-164" source="EFdcVy0Pm-yImV611Lgw-184" target="EFdcVy0Pm-yImV611Lgw-176">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFdcVy0Pm-yImV611Lgw-184" value="计算单车/人工作效率" style="whiteSpace=wrap;html=1;" vertex="1" parent="EFdcVy0Pm-yImV611Lgw-164">
+          <mxGeometry x="80" y="347" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

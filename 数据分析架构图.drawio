@@ -1,0 +1,145 @@
+<mxfile host="Electron" modified="2024-08-08T05:29:12.120Z" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/22.0.2 Chrome/114.0.5735.289 Electron/25.8.4 Safari/537.36" etag="bZLaFHc7izkaLrJ6TJp-" version="22.0.2" type="device">
+  <diagram name="第 1 页" id="IZAwltAdaI1taSysyIX7">
+    <mxGraphModel dx="1266" dy="696" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-1" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.car;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" vertex="1" parent="1">
+          <mxGeometry x="240" y="70" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-2" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="290" y="170" as="sourcePoint" />
+            <mxPoint x="290" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-3" value="基础平台" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry x="230" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-6" value="&lt;h3&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;font face=&quot;Verdana&quot; style=&quot;font-size: 14px;&quot;&gt;数据分析架构图&lt;/font&gt;&lt;/span&gt;&lt;/h3&gt;" style="swimlane;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;startSize=20;align=center;fillStyle=auto;swimlaneFillColor=none;sketch=1;curveFitting=1;jiggle=2;" vertex="1" parent="1">
+          <mxGeometry x="140" y="400" width="1130" height="650" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-8" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="90" y="120" width="150" height="450" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-9" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;数据收集&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontFamily=Architects Daughter;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="110" y="90" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-10" value="车联网数据" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#050505;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.car;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fillStyle=auto;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="135" y="155" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-11" value="基础平台" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/other/Worker_Container_App.svg;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="131" y="260" width="68" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-12" value="昆仑应用" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/App_Registrations.svg;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="140" y="380" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-13" value="车辆传感器" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.iot_thing_temperature_humidity_sensor;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="130" y="480" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-16" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="386" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-15" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="306" y="200" width="614" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-18" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;数据模型层&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontFamily=Architects Daughter;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="300" y="170" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-19" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;贴源层ODS&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="321" y="215" width="100" height="345" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-21" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;font face=&quot;Verdana&quot;&gt;计算引擎层：dolphinscheduler、ray、pytourch、sparkml、yarn&lt;br&gt;存储引擎层：hdfs、kafka、hudi、doris、csv&lt;/font&gt;&lt;br&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="306" y="90" width="614" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-22" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;资源调度层&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontFamily=Architects Daughter;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="300" y="60" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-23" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="436" y="215" width="464" height="345" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-24" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;数分集市层DADM&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontFamily=Architects Daughter;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="436" y="215" width="125" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-27" value="" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="rlETy-oX17AY4Z-Mxv-o-6" source="rlETy-oX17AY4Z-Mxv-o-15" target="rlETy-oX17AY4Z-Mxv-o-21">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="844" y="-30.089999999999975" as="sourcePoint" />
+            <mxPoint x="760" y="-50.00379310344812" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-28" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;FDM特征层&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="450" y="266" width="120" height="254" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-29" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;IDM个体中间层&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="597" y="260" width="142" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-30" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;RDM关系中间层&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="597" y="400" width="142" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-31" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;ADM应用层&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="770" y="260" width="120" height="254" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-32" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=20;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="970" y="140" width="150" height="430" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-33" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;集成应用&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontFamily=Architects Daughter;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="950" y="110" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-34" value="基础平台" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/other/Worker_Container_App.svg;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="1011" y="185" width="68" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-35" value="昆仑应用" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/App_Registrations.svg;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="1020" y="295" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-38" value="&lt;font face=&quot;Verdana&quot; style=&quot;font-size: 14px;&quot;&gt;scms&lt;/font&gt;" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.location_service_map;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="1022" y="382" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-39" value="。。。" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontFamily=Architects Daughter;" vertex="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry x="1020" y="480" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-40" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" edge="1" parent="rlETy-oX17AY4Z-Mxv-o-6">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="920" y="350" as="sourcePoint" />
+            <mxPoint x="970" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-43" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" edge="1" parent="rlETy-oX17AY4Z-Mxv-o-6" source="rlETy-oX17AY4Z-Mxv-o-28" target="rlETy-oX17AY4Z-Mxv-o-30">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="590" y="340" as="sourcePoint" />
+            <mxPoint x="618" y="333" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-44" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="rlETy-oX17AY4Z-Mxv-o-6" source="rlETy-oX17AY4Z-Mxv-o-29" target="rlETy-oX17AY4Z-Mxv-o-30">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="590" y="467" as="sourcePoint" />
+            <mxPoint x="618" y="467" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-46" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="rlETy-oX17AY4Z-Mxv-o-6" source="rlETy-oX17AY4Z-Mxv-o-29" target="rlETy-oX17AY4Z-Mxv-o-31">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="590" y="467" as="sourcePoint" />
+            <mxPoint x="618" y="467" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-47" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="rlETy-oX17AY4Z-Mxv-o-6" source="rlETy-oX17AY4Z-Mxv-o-30" target="rlETy-oX17AY4Z-Mxv-o-31">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="760" y="333" as="sourcePoint" />
+            <mxPoint x="780" y="334" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-48" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" edge="1" parent="rlETy-oX17AY4Z-Mxv-o-6" source="rlETy-oX17AY4Z-Mxv-o-28" target="rlETy-oX17AY4Z-Mxv-o-29">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="580" y="467" as="sourcePoint" />
+            <mxPoint x="607" y="467" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rlETy-oX17AY4Z-Mxv-o-25" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="700" as="sourcePoint" />
+            <mxPoint x="440" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,130 @@
+<mxfile host="Electron" modified="2023-10-09T01:33:12.599Z" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/22.0.2 Chrome/114.0.5735.289 Electron/25.8.4 Safari/537.36" etag="5Av31IftCVvB2GQpj1wE" version="22.0.2" type="device">
+  <diagram name="第 1 页" id="_VZ5ozyI1bXe2rk3cX7g">
+    <mxGraphModel dx="804" dy="690" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-3" value="" style="group;align=center;fontFamily=Lucida Console;" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="291" y="60" width="246" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-1" value="&lt;b&gt;业务调研: &lt;/b&gt;&lt;br&gt;需要对业务系统的业务进行了解&lt;br&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;b&gt;需求调研:&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;收集分析师运营人员对数据或者报表的需求&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-3">
+          <mxGeometry y="30" width="246" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-2" value="数据调研" style="text;html=1;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-3">
+          <mxGeometry x="65" width="116" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-10" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="291" y="230" width="246" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-8" value="&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;数据域划分是指面向业务分析,将业务过程或者维度进行抽象的集合&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-10">
+          <mxGeometry y="30" width="246" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-9" value="数据域划分" style="text;html=1;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-10">
+          <mxGeometry x="65" width="116" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-14" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="480" y="460" width="246" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-12" value="明确原子指标&lt;br&gt;明确派生指标&lt;br&gt;明确衍生指标&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-14">
+          <mxGeometry y="30" width="246" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-13" value="明确统计指标" style="text;html=1;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-14">
+          <mxGeometry x="65" width="116" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-15" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="110" y="460" width="246" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-16" value="1、明确业务过程与所属的业务域&lt;br&gt;2、明确业务过程与维度的关系" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-15">
+          <mxGeometry y="30" width="246" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-17" value="构建总线矩阵" style="text;html=1;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-15">
+          <mxGeometry x="65" width="116" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-18" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="110" y="660" width="620" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-19" value="构建一致性逻辑维度及维度属性&lt;br&gt;构建一致性度量和指标(原子指标 、派生指标、衍生指标)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-18">
+          <mxGeometry y="30" width="620" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-20" value="规范定义" style="text;html=1;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-18">
+          <mxGeometry x="65" width="116" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-21" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="110" y="860" width="246" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-22" value="构建一致性维表(DIM)&lt;br&gt;构建一致性事实表(DWD、DWB)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-21">
+          <mxGeometry y="30" width="246" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-23" value="明细模型设计" style="text;html=1;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-21">
+          <mxGeometry x="65" width="116" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-24" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="480" y="860" width="246" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-25" value="构建汇总模型(DWS)&lt;br&gt;构建应用汇总模型(ADS)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-24">
+          <mxGeometry y="30" width="246" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-26" value="汇总模型设计" style="text;html=1;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-24">
+          <mxGeometry x="65" width="116" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-27" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="291" y="1060" width="246" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-28" value="数据业务代码开发" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-27">
+          <mxGeometry y="30" width="246" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-29" value="代码开发" style="text;html=1;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-27">
+          <mxGeometry x="65" width="116" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-30" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="291" y="1280" width="246" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-31" value="调度配置、运行状态监控" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-30">
+          <mxGeometry y="30" width="246" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-32" value="部署运维" style="text;html=1;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;dashed=1;" vertex="1" parent="daS9mBD_Eea7IxOkHYYm-30">
+          <mxGeometry x="65" width="116" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="daS9mBD_Eea7IxOkHYYm-1" target="daS9mBD_Eea7IxOkHYYm-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-34" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="daS9mBD_Eea7IxOkHYYm-8" target="daS9mBD_Eea7IxOkHYYm-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-35" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="daS9mBD_Eea7IxOkHYYm-8" target="daS9mBD_Eea7IxOkHYYm-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-36" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="daS9mBD_Eea7IxOkHYYm-16" target="daS9mBD_Eea7IxOkHYYm-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-37" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="daS9mBD_Eea7IxOkHYYm-16" target="daS9mBD_Eea7IxOkHYYm-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-38" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.795;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="daS9mBD_Eea7IxOkHYYm-12" target="daS9mBD_Eea7IxOkHYYm-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-39" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.198;exitY=1.009;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitPerimeter=0;" edge="1" parent="1" source="daS9mBD_Eea7IxOkHYYm-19" target="daS9mBD_Eea7IxOkHYYm-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-41" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.797;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitPerimeter=0;" edge="1" parent="1" source="daS9mBD_Eea7IxOkHYYm-19">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="576" y="800" as="sourcePoint" />
+            <mxPoint x="604" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-42" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="daS9mBD_Eea7IxOkHYYm-22" target="daS9mBD_Eea7IxOkHYYm-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-43" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="daS9mBD_Eea7IxOkHYYm-22" target="daS9mBD_Eea7IxOkHYYm-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-44" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="daS9mBD_Eea7IxOkHYYm-25" target="daS9mBD_Eea7IxOkHYYm-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="daS9mBD_Eea7IxOkHYYm-45" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="daS9mBD_Eea7IxOkHYYm-28" target="daS9mBD_Eea7IxOkHYYm-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

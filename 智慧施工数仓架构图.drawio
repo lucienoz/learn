@@ -1,0 +1,27 @@
+<mxfile host="Electron" modified="2023-11-17T02:10:56.439Z" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/22.0.2 Chrome/114.0.5735.289 Electron/25.8.4 Safari/537.36" etag="RLP6KE6CkV_07nO7zR74" version="22.0.2" type="device">
+  <diagram name="第 1 页" id="QhwpUeu-YNC-xizKPY8v">
+    <mxGraphModel dx="1026" dy="690" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="智慧是施工数仓" id="gzT235ZVir3YkrBIEjMN-1">
+          <mxCell style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+            <mxGeometry x="250" y="170" width="1010" height="510" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="gzT235ZVir3YkrBIEjMN-2" value="数据源" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="gzT235ZVir3YkrBIEjMN-1">
+          <mxGeometry x="20" y="50" width="160" height="410" as="geometry" />
+        </mxCell>
+        <mxCell id="gzT235ZVir3YkrBIEjMN-3" value="scms" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="gzT235ZVir3YkrBIEjMN-2">
+          <mxGeometry x="20" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gzT235ZVir3YkrBIEjMN-4" value="昆仑工程管家" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="gzT235ZVir3YkrBIEjMN-2">
+          <mxGeometry x="20" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gzT235ZVir3YkrBIEjMN-5" value="物联网设备" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="gzT235ZVir3YkrBIEjMN-2">
+          <mxGeometry x="20" y="210" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

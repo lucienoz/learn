@@ -1,0 +1,111 @@
+<mxfile host="Electron" modified="2024-08-09T09:54:08.416Z" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/22.0.2 Chrome/114.0.5735.289 Electron/25.8.4 Safari/537.36" etag="zuCUKkT-y0Tbku4gr6MP" version="22.0.2" type="device">
+  <diagram name="第 1 页" id="B-VxPXkJAmYUQ7euW3Jc">
+    <mxGraphModel dx="1853" dy="696" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-2" value="时间间隔JOIN" style="swimlane;whiteSpace=wrap;html=1;strokeColor=#0f0f0f;fontColor=#FFFFFF;fillColor=#182E3E;glass=0;rounded=0;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="260" y="120" width="940" height="450" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-14" value="挖机Buffer,存活时间=时间间隔" style="swimlane;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-2">
+          <mxGeometry x="95" y="60" width="750" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-17" value="Event 1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-14">
+          <mxGeometry x="15" y="30" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-15" value="矿卡Buffer,存活时间=时间间隔" style="swimlane;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-2">
+          <mxGeometry x="100" y="320" width="750" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-18" value="Event 1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-15">
+          <mxGeometry x="10" y="30" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-24" value="查找对方Buffer是否存在相同时间间隔的数据" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-2">
+          <mxGeometry x="370" y="185" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-22" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fillColor=#d80073;strokeColor=#A50040;" edge="1" parent="aFzdsW7u-ZRA08SfWjMI-2" source="aFzdsW7u-ZRA08SfWjMI-17" target="aFzdsW7u-ZRA08SfWjMI-24">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="79" y="200" as="sourcePoint" />
+            <mxPoint x="300" y="195" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="170" y="150" />
+              <mxPoint x="450" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-23" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fillColor=#60a917;strokeColor=#2D7600;" edge="1" parent="aFzdsW7u-ZRA08SfWjMI-2" source="aFzdsW7u-ZRA08SfWjMI-18" target="aFzdsW7u-ZRA08SfWjMI-24">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="154" y="230" as="sourcePoint" />
+            <mxPoint x="300" y="225" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="170" y="300" />
+              <mxPoint x="450" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-25" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#d0cee2;strokeColor=#56517e;" edge="1" parent="aFzdsW7u-ZRA08SfWjMI-2" source="aFzdsW7u-ZRA08SfWjMI-24">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="600" y="250" as="sourcePoint" />
+            <mxPoint x="1010" y="225" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-4" value="挖机流，key=0001_1_0001" style="swimlane;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="-440" y="200" width="670" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-6" value="Event 1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-4">
+          <mxGeometry x="540" y="30" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-8" value="Event 2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-4">
+          <mxGeometry x="400" y="30" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-10" value="Event 3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-4">
+          <mxGeometry x="270" y="30" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-12" value="•••••" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-4">
+          <mxGeometry x="80" y="35" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-5" value="矿卡流，key=0001_1_0001" style="swimlane;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="-440" y="370" width="670" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-7" value="Event 1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-5">
+          <mxGeometry x="540" y="30" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-9" value="Event 2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-5">
+          <mxGeometry x="400" y="30" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-11" value="Event 3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-5">
+          <mxGeometry x="270" y="30" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-13" value="•••••" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-5">
+          <mxGeometry x="80" y="35" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-19" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#d80073;strokeColor=#A50040;" edge="1" parent="1" source="aFzdsW7u-ZRA08SfWjMI-6" target="aFzdsW7u-ZRA08SfWjMI-17">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="240" y="250" as="sourcePoint" />
+            <mxPoint x="360" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-20" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#60a917;strokeColor=#2D7600;" edge="1" parent="1" source="aFzdsW7u-ZRA08SfWjMI-7" target="aFzdsW7u-ZRA08SfWjMI-18">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="230" y="260" as="sourcePoint" />
+            <mxPoint x="380" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-26" value="挖机矿卡整合流" style="swimlane;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="1">
+          <mxGeometry x="1270" y="300" width="670" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-27" value="Event 1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fad9d5;strokeColor=#ae4132;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-26">
+          <mxGeometry x="540" y="30" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-28" value="Event 2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fad9d5;strokeColor=#ae4132;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-26">
+          <mxGeometry x="400" y="30" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-29" value="Event 3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fad9d5;strokeColor=#ae4132;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-26">
+          <mxGeometry x="270" y="30" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aFzdsW7u-ZRA08SfWjMI-30" value="•••••" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="aFzdsW7u-ZRA08SfWjMI-26">
+          <mxGeometry x="80" y="35" width="120" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
